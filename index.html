@@ -1,2 +1,1296 @@
-<h1> This is the product of all handmade and artificial jewelleries specially for women     </h1>
-<h1>  You will find beauty with sparkle            </h1>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K_Jewelleries | Luxury Jewellery</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #b38a51;
+    --dark: #211a16;
+    --cream: #f8f5ef;
+    --white: #fffdfa;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+    background: var(--white);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Announcement */
+
+.announcement {
+    background: #17120f;
+    color: #e8d4b5;
+    text-align: center;
+    padding: 11px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+    border-bottom: 1px solid #eee6dc;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.header-icons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.header-icons button {
+    background: none;
+    border: none;
+    font-size: 18px;
+}
+
+.menu-btn {
+    display: none;
+}
+
+/* Hero */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 600px;
+    background: var(--cream);
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 12%;
+}
+
+.subtitle {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 75px;
+    font-weight: 500;
+    line-height: 1;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.hero p {
+    font-size: 13px;
+    color: #81766e;
+    line-height: 2;
+    max-width: 420px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #211a16;
+    color: white;
+    border: 1px solid #211a16;
+    padding: 16px 25px;
+    width: fit-content;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+}
+
+.hero-image {
+    min-height: 600px;
+    background: url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=1200') center/cover;
+}
+
+/* Benefits */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 35px 7%;
+    border-bottom: 1px solid #eee6dc;
+    gap: 20px;
+}
+
+.benefit {
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #766b60;
+}
+
+.benefit i {
+    color: var(--gold);
+    font-size: 22px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* Common sections */
+
+section {
+    padding: 90px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #81766e;
+    font-size: 13px;
+}
+
+/* Categories */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+}
+
+.category {
+    height: 310px;
+    position: relative;
+    overflow: hidden;
+}
+
+.category img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.category:hover img {
+    transform: scale(1.08);
+}
+
+.category::after {
+    content: "";
+    position: absolute;
+    inset: 50% 0 0;
+    background: linear-gradient(transparent,#0009);
+}
+
+.category h3 {
+    position: absolute;
+    bottom: 25px;
+    left: 20px;
+    z-index: 2;
+    color: white;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
+}
+
+/* Products */
+
+.products-section {
+    background: var(--cream);
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    border: 1px solid #d7cabb;
+    padding: 10px 16px;
+    background: transparent;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--dark);
+    color: white;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.product {
+    background: white;
+    transition: .3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #0001;
+}
+
+.product-image {
+    height: 270px;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product:hover img {
+    transform: scale(1.06);
+}
+
+.add-btn {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    width: calc(100% - 24px);
+    padding: 12px;
+    background: white;
+    border: none;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.add-btn:hover {
+    background: var(--gold);
+    color: white;
+}
+
+.product-info {
+    padding: 17px;
+}
+
+.product-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #8b693e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Our story */
+
+.story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.story img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.story h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 57px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.story p {
+    color: #81766e;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* Craft section */
+
+.craft {
+    text-align: center;
+    background: #17120f;
+    color: white;
+}
+
+.craft h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.craft p {
+    color: #c1b5a8;
+    max-width: 650px;
+    margin: auto;
+    line-height: 2;
+    font-size: 13px;
+}
+
+/* Testimonials */
+
+.testimonials {
+    background: var(--cream);
+}
+
+.reviews {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.review {
+    background: white;
+    padding: 30px;
+}
+
+.review .stars {
+    color: var(--gold);
+}
+
+.review p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+/* Newsletter */
+
+.newsletter {
+    background: #eee5d9;
+    text-align: center;
+}
+
+.newsletter h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.newsletter input {
+    padding: 15px;
+    width: 280px;
+    border: 1px solid #c7b8a6;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 16px 22px;
+    background: #211a16;
+    color: white;
+    border: none;
+}
+
+/* Footer */
+
+footer {
+    background: #17120f;
+    color: white;
+    padding: 65px 7% 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
+footer h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+footer h3 span {
+    color: var(--gold);
+}
+
+footer h4 {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+footer p, footer li {
+    color: #b9ada1;
+    font-size: 11px;
+    line-height: 2.5;
+    list-style: none;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid #ffffff20;
+    margin-top: 45px;
+    padding-top: 20px;
+    color: #9d9083;
+    font-size: 10px;
+    text-align: center;
+}
+
+/* Cart */
+
+.cart-count {
+    background: var(--gold);
+    color: white;
+    border-radius: 50%;
+    padding: 3px 7px;
+    font-size: 10px;
+}
+
+.cart-panel {
+    position: fixed;
+    right: -420px;
+    top: 0;
+    width: 380px;
+    max-width: 100%;
+    height: 100%;
+    background: white;
+    z-index: 200;
+    padding: 25px;
+    box-shadow: 0 0 30px #0002;
+    transition: .3s;
+    overflow-y: auto;
+}
+
+.cart-panel.open {
+    right: 0;
+}
+
+.cart-panel h2 {
+    font-family: 'Cormorant Garamond', serif;
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 12px;
+}
+
+.close-cart {
+    float: right;
+    background: none;
+    border: none;
+    font-size: 23px;
+}
+
+.cart-total {
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+@media(max-width:900px) {
+    .categories,.product-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+}
+
+@media(max-width:650px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 25px;
+        flex-direction: column;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero,.story {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        padding: 65px 8%;
+    }
+
+    .hero-image {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .benefits {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .categories,.product-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 12px;
+    }
+
+    .category {
+        height: 220px;
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+    section {
+        padding: 65px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .reviews {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .story h2 {
+        font-size: 45px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+    ✧ EXTRAORDINARY JEWELLERY · HANDCRAFTED WITH LOVE ✧
+</div>
+
+<header>
+    <button class="menu-btn" id="menuBtn"><i class="fa-solid fa-bars"></i></button>
+
+    <a href="#" class="logo">K<span>_</span>Jewelleries</a>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#products">Shop</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-icons">
+        <button onclick="document.getElementById('searchInput').focus()">
+            <i class="fa-solid fa-search"></i>
+        </button>
+
+        <button id="cartBtn">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </button>
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home" style="padding:0">
+
+    <div class="hero-content">
+        <span class="subtitle">Luxury jewellery collection</span>
+
+        <h1>
+            Shine With<br>
+            <span>Elegance.</span>
+        </h1>
+
+        <p>
+            Discover extraordinary handcrafted jewellery,
+            beautifully designed with sparkling diamond details.
+            Every piece tells a story of elegance, beauty and love.
+        </p>
+
+        <a href="#products" class="btn">
+            Explore Collection →
+        </a>
+    </div>
+
+    <div class="hero-image"></div>
+
+</section>
+
+<!-- BENEFITS -->
+
+<div class="benefits">
+    <div class="benefit">
+        <i class="fa-regular fa-gem"></i>
+        Premium Quality
+    </div>
+
+    <div class="benefit">
+        <i class="fa-solid fa-hands"></i>
+        Handmade Work
+    </div>
+
+    <div class="benefit">
+        <i class="fa-solid fa-award"></i>
+        Elegant Designs
+    </div>
+
+    <div class="benefit">
+        <i class="fa-solid fa-box-open"></i>
+        Luxury Packaging
+    </div>
+</div>
+
+<!-- COLLECTIONS -->
+
+<section id="collections">
+
+    <div class="section-heading">
+        <small>Discover your beauty</small>
+        <h2>Our Collections</h2>
+        <p>Find the perfect jewellery for every special moment.</p>
+    </div>
+
+    <div class="categories">
+
+        <a href="#products" class="category">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700" alt="Necklaces">
+            <h3>Necklaces</h3>
+        </a>
+
+        <a href="#products" class="category">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700" alt="Chains">
+            <h3>Chains & Pendants</h3>
+        </a>
+
+        <a href="#products" class="category">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700" alt="Earrings">
+            <h3>Earrings & Jhumkas</h3>
+        </a>
+
+        <a href="#products" class="category">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700" alt="Rings">
+            <h3>Diamond Rings</h3>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section" id="products">
+
+    <div class="section-heading">
+        <small>Our exclusive collection</small>
+        <h2>Featured Jewellery</h2>
+        <p>Beautiful pieces made to be treasured forever.</p>
+    </div>
+
+    <div class="filters">
+
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="necklace">Necklaces</button>
+        <button class="filter-btn" data-filter="chain">Chains</button>
+        <button class="filter-btn" data-filter="pendant">Pendants</button>
+        <button class="filter-btn" data-filter="earring">Earrings</button>
+        <button class="filter-btn" data-filter="jhumka">Jhumkas</button>
+        <button class="filter-btn" data-filter="bracelet">Bracelets</button>
+        <button class="filter-btn" data-filter="ring">Rings</button>
+
+    </div>
+
+    <div style="text-align:center;margin-bottom:25px">
+        <input type="search" id="searchInput"
+        placeholder="Search jewellery..."
+        style="padding:13px;width:280px;max-width:90%;border:1px solid #ddd">
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+        <div class="product" data-category="necklace" data-name="Celeste Diamond Necklace">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600" alt="Celeste necklace">
+                <button class="add-btn" data-id="1">Add to Cart</button>
+            </div>
+            <div class="product-info">
+                <h3>Celeste Diamond Necklace</h3>
+                <p>Handcrafted Luxury Collection</p>
+                <span class="price">NPR 18,500</span>
+            </div>
+        </div>
+
+        <div class="product" data-category="chain" data-name="Eternal Gold Chain">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600" alt="Gold chain">
+                <button class="add-btn" data-id="2">Add to Cart</button>
+            </div>
+            <div class="product-info">
+                <h3>Eternal Gold Chain</h3>
+                <p>Elegant Everyday Collection</p>
+                <span class="price">NPR 9,800</span>
+            </div>
+        </div>
+
+        <div class="product" data-category="pendant" data-name="Heart Diamond Pendant">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=600" alt="Diamond pendant">
+                <button class="add-btn" data-id="3">Add to Cart</button>
+            </div>
+            <div class="product-info">
+                <h3>Heart Diamond Pendant</h3>
+                <p>Special Keepsake Collection</p>
+                <span class="price">NPR 7,500</span>
+            </div>
+        </div>
+
+        <div class="product" data-category="earring" data-name="Aurora Diamond Earrings">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600" alt="Diamond earrings">
+                <button class="add-btn" data-id="4">Add to Cart</button>
+            </div>
+            <div class="product-info">
+                <h3>Aurora Diamond Earrings</h3>
+                <p>Luxury Diamond Collection</p>
+                <span class="price">NPR 12,900</span>
+            </div>
+        </div>
+
+        <div class="product" data-category="jhumka" data-name="Royal Handmade Jhumkas">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600" alt="Handmade jhumkas">
+                <button class="add-btn" data-id="5">Add to Cart</button>
+            </div>
+            <div class="product-info">
+                <h3>Royal Handmade Jhumkas</h3>
+                <p>Traditional Artisan Collection</p>
+                <span class="price">NPR 6,800</span>
+            </div>
+        </div>
+
+        <div class="product" data-category="bracelet" data-name="Diamond Tennis Bracelet">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600" alt="Diamond bracelet">
+                <button class="add-btn" data-id="6">Add to Cart</button>
+            </div>
+            <div class="product-info">
+                <h3>Diamond Tennis Bracelet</h3>
+                <p>Premium Signature Collection</p>
+                <span class="price">NPR 14,200</span>
+            </div>
+        </div>
+
+        <div class="product" data-category="ring" data-name="Evermore Diamond Ring">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600" alt="Diamond ring">
+                <button class="add-btn" data-id="7">Add to Cart</button>
+            </div>
+            <div class="product-info">
+                <h3>Evermore Diamond Ring</h3>
+                <p>Timeless Diamond Collection</p>
+                <span class="price">NPR 11,600</span>
+            </div>
+        </div>
+
+        <div class="product" data-category="pendant" data-name="Memory Gold Locket">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600" alt="Gold locket">
+                <button class="add-btn" data-id="8">Add to Cart</button>
+            </div>
+            <div class="product-info">
+                <h3>Memory Gold Locket</h3>
+                <p>Handcrafted Keepsake</p>
+                <span class="price">NPR 8,400</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- OUR STORY -->
+
+<section class="story" id="story">
+
+    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1000" alt="Jewellery craftsmanship">
+
+    <div>
+        <small class="subtitle">Our Story</small>
+
+        <h2>Beauty Crafted With Love.</h2>
+
+        <p>
+            Welcome to K_Jewelleries, where luxury meets
+            creativity and every design celebrates elegance.
+        </p>
+
+        <p>
+            We believe jewellery is more than an accessory.
+            It represents memories, relationships, confidence
+            and unforgettable moments.
+        </p>
+
+        <p>
+            Our collection brings together extraordinary designs,
+            detailed handmade work and timeless inspiration.
+        </p>
+
+        <a href="#products" class="btn">Discover More →</a>
+    </div>
+
+</section>
+
+<!-- CRAFT -->
+
+<section class="craft">
+
+    <small class="subtitle">Our Promise</small>
+
+    <h2>Crafted To Shine Forever</h2>
+
+    <p>
+        From delicate diamond settings to beautifully
+        handcrafted traditional designs, every detail
+        reflects our passion for extraordinary jewellery.
+        Celebrate your individuality with K_Jewelleries.
+    </p>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="testimonials">
+
+    <div class="section-heading">
+        <small>Customer Love</small>
+        <h2>What Makes Us Special</h2>
+    </div>
+
+    <div class="reviews">
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"Beautiful design and elegant finishing.
+            Absolutely love my jewellery!"</p>
+            <strong>Happy Customer</strong>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"The perfect gift. The design and packaging
+            were so beautiful."</p>
+            <strong>Jewellery Lover</strong>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"Elegant, unique and timeless.
+            Looking forward to shopping again."</p>
+            <strong>Valued Customer</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+
+    <small class="subtitle">Stay Connected</small>
+
+    <h2>A Little Sparkle In Your Inbox</h2>
+
+    <p>Discover new arrivals and exclusive collections.</p>
+
+    <form id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+
+    <div class="footer-grid">
+
+        <div>
+            <h3>K<span>_</span>Jewelleries</h3>
+            <p>
+                Extraordinary jewellery, thoughtfully crafted.
+                Celebrate your special moments with timeless elegance.
+            </p>
+        </div>
+
+        <div>
+            <h4>EXPLORE</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#story">Our Story</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>CUSTOMER CARE</h4>
+            <ul>
+                <li>Shipping Information</li>
+                <li>Return Policy</li>
+                <li>Jewellery Care</li>
+                <li>FAQs</li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>CONTACT US</h4>
+            <p>Email: hello@k-jewelleries.com</p>
+            <p>Phone: +977 98XXXXXXXX</p>
+            <p>Location: Nepal</p>
+            <br>
+            <p>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-pinterest"></i>
+            </p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 K_Jewelleries. All Rights Reserved.
+    </div>
+
+</footer>
+
+<!-- SHOPPING CART -->
+
+<div class="cart-panel" id="cartPanel">
+
+    <button class="close-cart" id="closeCart">×</button>
+
+    <h2>Your Shopping Bag</h2>
+
+    <div id="cartItems">
+        Your bag is empty.
+    </div>
+
+    <div class="cart-total">
+        Total: <span id="cartTotal">NPR 0</span>
+    </div>
+
+    <br>
+
+    <button class="btn" id="checkout">
+        Continue to Enquire
+    </button>
+
+</div>
+
+<script>
+
+// MOBILE MENU
+
+$('#menuBtn').click(function() {
+    $('#navbar').toggleClass('open');
+});
+
+$('nav a').click(function() {
+    $('#navbar').removeClass('open');
+});
+
+// PRODUCT FILTER
+
+$('.filter-btn').click(function() {
+
+    $('.filter-btn').removeClass('active');
+    $(this).addClass('active');
+
+    let category = $(this).data('filter');
+
+    $('.product').each(function() {
+
+        if(category === 'all' ||
+           $(this).data('category') === category) {
+
+            $(this).show();
+
+        } else {
+
+            $(this).hide();
+
+        }
+
+    });
+
+});
+
+// SEARCH
+
+$('#searchInput').on('input', function() {
+
+    let value = $(this).val().toLowerCase();
+
+    $('.product').each(function() {
+
+        let name = $(this).data('name').toLowerCase();
+
+        $(this).toggle(name.includes(value));
+
+    });
+
+});
+
+// SHOPPING CART
+
+let cart = [];
+
+let products = [
+    {id:1,name:'Celeste Diamond Necklace',price:18500},
+    {id:2,name:'Eternal Gold Chain',price:9800},
+    {id:3,name:'Heart Diamond Pendant',price:7500},
+    {id:4,name:'Aurora Diamond Earrings',price:12900},
+    {id:5,name:'Royal Handmade Jhumkas',price:6800},
+    {id:6,name:'Diamond Tennis Bracelet',price:14200},
+    {id:7,name:'Evermore Diamond Ring',price:11600},
+    {id:8,name:'Memory Gold Locket',price:8400}
+];
+
+function renderCart() {
+
+    let html = '';
+    let total = 0;
+    let count = 0;
+
+    cart.forEach(function(item) {
+
+        total += item.price * item.quantity;
+        count += item.quantity;
+
+        html += `
+            <div class="cart-item">
+                <span>${item.name} × ${item.quantity}</span>
+                <span>NPR ${(item.price * item.quantity).toLocaleString('en-IN')}</span>
+                <button onclick="removeItem(${item.id})">Remove</button>
+            </div>
+        `;
+
+    });
+
+    $('#cartItems').html(
+        html || 'Your bag is empty.'
+    );
+
+    $('#cartTotal').text(
+        'NPR ' + total.toLocaleString('en-IN')
+    );
+
+    $('#cartCount').text(count);
+
+}
+
+$('.add-btn').click(function() {
+
+    let id = Number($(this).data('id'));
+
+    let product = products.find(p => p.id === id);
+
+    let existing = cart.find(p => p.id === id);
+
+    if(existing) {
+
+        existing.quantity++;
+
+    } else {
+
+        cart.push({
+            ...product,
+            quantity: 1
+        });
+
+    }
+
+    renderCart();
+
+    alert(product.name + ' added to your shopping bag!');
+
+});
+
+function removeItem(id) {
+
+    cart = cart.filter(item => item.id !== id);
+
+    renderCart();
+
+}
+
+// OPEN CART
+
+$('#cartBtn').click(function() {
+    $('#cartPanel').addClass('open');
+});
+
+$('#closeCart').click(function() {
+    $('#cartPanel').removeClass('open');
+});
+
+// NEWSLETTER
+
+$('#newsletterForm').submit(function(e) {
+
+    e.preventDefault();
+
+    alert('Thank you for subscribing to K_Jewelleries!');
+
+    this.reset();
+
+});
+
+// CHECKOUT DEMO
+
+$('#checkout').click(function() {
+
+    if(cart.length === 0) {
+
+        alert('Your shopping bag is empty!');
+
+    } else {
+
+        alert('Thank you for choosing K_Jewelleries! Please contact us to confirm your order.');
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
