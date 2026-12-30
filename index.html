@@ -504,18 +504,22 @@
     <div>❖ Gift packaging</div>
   </div>
 
-  
+
   <section id="collections">
     <div class="head"><span class="sub">Shop by occasion</span>
       <h2>Our Collections</h2>
     </div>
-    <div class="cats"><a href="#shop" data-pick="Wedding">
+    <div class="cats"><a href="#shop" data-pick="Wedding"
+        style="background-image: linear-gradient(to top, rgba(0,0,0,.8), rgba(0,0,0,.1)), url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&amp;fit=crop&amp;w=800&amp;q=85'); background-size: cover; background-position: center;">
         <h3>Wedding</h3><span>For the bride and family</span>
-      </a><a href="#shop" data-pick="Teej">
+      </a><a href="#shop" data-pick="Teej"
+        style="background-image: linear-gradient(to top, rgba(0,0,0,.8), rgba(0,0,0,.1)), url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&amp;fit=crop&amp;w=800&amp;q=85'); background-size: cover; background-position: center;">
         <h3>Teej</h3><span>Red, green and gold</span>
-      </a><a href="#shop" data-pick="Dashain & Tihar">
+      </a><a href="#shop" data-pick="Dashain & Tihar"
+        style="background-image: linear-gradient(to top, rgba(0,0,0,.8), rgba(0,0,0,.1)), url('https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&amp;fit=crop&amp;w=800&amp;q=85'); background-size: cover; background-position: center;">
         <h3>Dashain & Tihar</h3><span>Gifts and blessings</span>
-      </a><a href="#shop" data-pick="Everyday">
+      </a><a href="#shop" data-pick="Everyday"
+        style="background-image: linear-gradient(to top, rgba(0,0,0,.8), rgba(0,0,0,.1)), url('https://images.unsplash.com/photo-1564616836577-9bd4ece8c1f5?auto=format&amp;fit=crop&amp;w=800&amp;q=85'); background-size: cover; background-position: center;">
         <h3>Everyday</h3><span>Light daily wear</span>
       </a></div>
   </section>
@@ -598,38 +602,25 @@
 
     const P = 'https://images.unsplash.com/photo-';
 
+    // Stock photography from Unsplash; each product has a unique image.
+    // Photos are illustrative, not photographs of actual inventory.
     const products = [
-      ['Minimal Gold Chain', 'Necklaces', 'Everyday', 2499, 'Minimal Korean-inspired gold chain', '1564616836577-9bd4ece8c1f5'],
-
-      ['Layered Necklace', 'Necklaces', 'Aesthetic', 3499, 'Trendy layered necklace for streetwear outfits', '1599643478518-a784e5dc4c8f'],
-
-      ['Pearl Necklace', 'Necklaces', 'Party', 2199, 'Elegant pearl necklace for soft girl aesthetic', '1767391255584-763f98ced9d0'],
-
-      ['Heart Pendant', 'Pendants', 'Gift', 1799, 'Cute heart pendant for couples and gifting', '1602173574767-37ac01994b2a'],
-
-      ['Silver Hoop Earrings', 'Earrings', 'Everyday', 1299, 'Minimal hoop earrings for casual outfits', '1606760227091-3dd870d97f1d'],
-
-      ['Korean Stud Earrings', 'Earrings', 'College', 999, 'Delicate aesthetic stud earrings', '1535632066927-ab7c9ab60908'],
-
-      ['Vintage Ring', 'Rings', 'Aesthetic', 1499, 'Vintage-inspired statement ring', '1605100804763-247f67b3557e'],
-
-      ['Adjustable Ring', 'Rings', 'Everyday', 899, 'Minimal adjustable fashion ring', '1793054733110-b22c822e97b6'],
-
-      ['Chain Bracelet', 'Bracelets', 'Everyday', 1999, 'Slim modern chain bracelet', '1611591437281-460bfbe1220a'],
-
-      ['Statement Earrings', 'Earrings', 'Party', 1899, 'Bold earrings for parties and events', '1606760227091-3dd870d97f1d'],
-
-      ['Aesthetic Jewellery Set', 'Jewellery Sets', 'Party', 4999, 'Matching necklace and earrings set', '1767391255584-763f98ced9d0'],
-
-      ['Luxury Jewellery Set', 'Jewellery Sets', 'Wedding', 8999, 'Elegant matching jewellery collection', '1793054733110-b22c822e97b6'],
-
-      ['Y2K Necklace', 'Necklaces', 'Streetwear', 1699, 'Trendy chain necklace for Y2K outfits', '1564616836577-9bd4ece8c1f5'],
-
-      ['Couple Ring', 'Rings', 'Gift', 2499, 'Matching rings for couples', '1605100804763-247f67b3557e'],
-
-      ['Charm Bracelet', 'Bracelets', 'Gift', 1599, 'Cute charm bracelet for gifting', '1611591437281-460bfbe1220a'],
-
-      ['Statement Pendant', 'Pendants', 'Streetwear', 1999, 'Modern pendant for streetwear styling', '1602173574767-37ac01994b2a']
+      ['Minimal Gold Chain', 'Necklaces', 'Everyday', 2499, 'Delicate circular pendant necklace', '1773929345739-94db8a4ccd0c'],
+      ['Gold Necklace Set', 'Necklaces', 'Wedding', 3499, 'Ornate gold necklace and matching earrings', '1758995115682-1452a1a9e35b'],
+      ['Layered Gold Necklace', 'Necklaces', 'Aesthetic', 2199, 'Statement gold necklace styling', '1599643478518-a784e5dc4c8f'],
+      ['Heart Pendant', 'Pendants', 'Gift', 1799, 'A romantic pendant for gifting', '1602173574767-37ac01994b2a'],
+      ['Silver Hoop Earrings', 'Earrings', 'Everyday', 1299, 'Sculptural silver hoop earrings', '1677913842001-3941986ca979'],
+      ['Gold Stud Earrings', 'Earrings', 'College', 999, 'Round gold stud earrings', '1721103418236-3e314539f849'],
+      ['Nepali Gold Ring', 'Rings', 'Aesthetic', 1499, 'Gold ring with diamond accents', '1647581301471-9eadeab8f4e8'],
+      ['Vintage Ring', 'Rings', 'Everyday', 899, 'Vintage-inspired gold ring', '1605100804763-247f67b3557e'],
+      ['Chain Bracelet', 'Bracelets', 'Everyday', 1999, 'Gold bracelet for daily styling', '1611591437281-460bfbe1220a'],
+      ['Gold Statement Earrings', 'Earrings', 'Teej', 1899, 'Decorative earrings for celebrations', '1630019852942-f89202989a59'],
+      ['Gold Jewellery Set', 'Jewellery Sets', 'Party', 4999, 'Gold necklace and earrings on a pastel background', '1767391255584-763f98ced9d0'],
+      ['Bridal Jewellery Set', 'Jewellery Sets', 'Wedding', 8999, 'Ornate floral necklace and matching earrings', '1787769500023-197fa5921f43'],
+      ['Wedding Ring', 'Rings', 'Wedding', 1699, 'Gold diamond ring on satin', '1763256614634-7feb3ff79ff3'],
+      ['Couple Ring Set', 'Rings', 'Gift', 2499, 'Romantic gold rings', '1627293501081-a1f856f447b4'],
+      ['Charm Bracelet', 'Bracelets', 'Gift', 1599, 'Braided bracelet with heart charm', '1781901727793-e012af82b6d5'],
+      ['Festive Jewellery Set', 'Jewellery Sets', 'Dashain & Tihar', 1999, 'Gold and silver jewellery assortment', '1606760227091-3dd870d97f1d']
     ].map(([name, cat, occ, price, note, img], id) => ({ id, name, cat, occ, price, note, img }));
     const $ = id => document.getElementById(id);
     const npr = n => 'NPR ' + n.toLocaleString('en-IN');
@@ -648,7 +639,7 @@
     function showProducts() {
       const q = $('search').value.trim().toLowerCase();
       const list = products.filter(p => (cat === 'All' || p.cat === cat || p.occ === cat) && (p.name + ' ' + p.cat + ' ' + p.occ).toLowerCase().includes(q));
-      $('grid').innerHTML = list.map(p => { const src = p.img ? P + p.img + '?w=600' : 'images/' + p.name.toLowerCase().replaceAll(' ', '-') + '.jpg'; return `<article class="card"><div class="pic">${p.name}<br>Photo coming soon<img src="${src}" alt="${p.name}" loading="lazy" onerror="this.remove()"></div><div class="info"><h3>${p.name}</h3><p>${p.note}</p><span class="price">${npr(p.price)}</span><button class="btn" data-add="${p.id}">Add to Cart</button></div></article>` }).join('') || '<p>No jewellery matches. Try another word.</p>';
+      $('grid').innerHTML = list.map(p => { const src = P + p.img + '?auto=format&fit=crop&w=800&h=800&q=85'; return `<article class="card"><div class="pic"><span>Image unavailable</span><img src="${src}" alt="${p.name}" loading="lazy" onerror="this.remove()"></div><div class="info"><h3>${p.name}</h3><p>${p.note}</p><span class="price">${npr(p.price)}</span><button class="btn" data-add="${p.id}">Add to Cart</button></div></article>` }).join('') || '<p>No jewellery matches. Try another word.</p>';
     }
 
     function showBag() {
